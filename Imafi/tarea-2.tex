@@ -1,0 +1,95 @@
+\documentclass[]{article}
+
+\usepackage[spanish]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+
+%opening
+\title{Tarea 2 IMAFI}
+\author{Javier Martínez, Catalina González, Williams Ajata}
+\date{01 de julio de 2026}
+
+\begin{document}
+	
+	\maketitle
+	
+	
+	\section*{0.  Obtener datos}
+	
+	Luego de una intensa búsqueda se recopilaron los datos en el excel adjuntado.
+	
+	\section{Calcular cuota mensual}
+	
+	Según la fórmula presentada en el enunciado de la tarea:
+	
+	\begin{equation*}
+		C = \frac{P \cdot i}{1 - (1+i)^{-n}}
+	\end{equation*}
+	
+	Y asignando a $P$ el valor del monto adeudado, 
+	
+	\section{Costo total del crédito}
+	
+	\section{Intereses pagados}
+	
+	\textit{Los intereses se encuentran calculados en Excel según la fórmula Intereses = CTC - Monto solicitado}
+	
+	\section{Comparación de alternativas}
+	\begin{table}[h]
+		\centering
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Institución & Plazo (Meses) & Cuota (CLP) & Costo total (CLP) & Intereses (CLP) & Más conveniente \\
+			\hline
+			Falabella & 12 & 97\thinspace995 & 1\thinspace175\thinspace940 & 175\thinspace940 & No \\
+			\hline
+			Falabella & 24 & 56\thinspace072 & 1\thinspace345\thinspace728 & 345\thinspace728 & No \\
+			\hline
+			Falabella & 36 & 42\thinspace484 & 1\thinspace529\thinspace424 & 529\thinspace424 & No \\
+			\hline
+			Banco Consorcio & 12 & 95\thinspace612 & 1\thinspace147\thinspace344 & 147\thinspace344 & No \\
+			\hline
+			Banco Consorcio & 24 & 53\thinspace552 & 1\thinspace285\thinspace248 & 285\thinspace248 & No \\
+			\hline
+			Banco Consorcio & 36 & 39\thinspace800 & 1\thinspace432\thinspace800 & 432\thinspace800 & No \\
+			\hline
+			Caja Los Héroes & 12 & 100\thinspace932 & 1\thinspace211\thinspace184 & 211\thinspace184 & No \\
+			\hline
+			Caja Los Héroes & 24 & 59\thinspace052 & 1\thinspace417\thinspace248 & 417\thinspace248 & No \\
+			\hline
+			Caja Los Héroes & 36 & 45\thinspace501 & 1\thinspace638\thinspace036 & 638\thinspace036 & No \\
+			\hline
+			Ahorrocoop & 12 & 95\thinspace794 & 1\thinspace149\thinspace528 & 148\thinspace528 & No \\
+			\hline
+			Ahorrocoop & 24 & 52\thinspace006 & 1\thinspace248\thinspace144 & 248\thinspace144 & Sí \\
+			\hline
+			Ahorrocoop & 36 & 39\thinspace666 & 1\thinspace427\thinspace976 & 427\thinspace976 & No \\
+			\hline
+		\end{tabular}
+	\end{table}
+	
+	
+	\section{Análisis de mora}
+	
+	
+	
+	\section{Preguntas}
+	
+	\begin{enumerate}
+		\item Banco consorcio por un préstamo a 12 meses presentó el menor CTC de entre las opciones (\$1.147.344)
+		\item La cuota disminuyó en todos los casos de nuestra muestra, esto es consistente con la fórmula dada, ya que la pendiente respecto a n es negativa.
+		\item El costo total aumentó en todos los casos, pero el valor de la cuota disminuyó bajo esa condición. Probablemente es así por el efecto psicológico que puede causar el ver una cuota más baja: pensar que es una buena oferta
+		\item La que tiene mayor costo de mora fue Caja Los Héroes, por lo que se considera la que más castiga los atrasos
+		\item No. El factor que determina la conveniencia real es la tasa de descuento del flujo total, la cual depende del valor de las cuotas mensuales, las comisiones y las fechas de pago
+	\end{enumerate}
+	
+	\section{Conclusión final}
+	
+	Con estos datos, la mejor opción es un préstamo de 24 meses en Ahorrocoop puesto que tiene la menor tasa de descuento del flujo total, un 1.85\% aproximadamente. De todas formas, es excesivamente alto, teniendo en cuenta que anualizado equivale a un 24.68\%, muy por encima de la tasa libre de riesgo o un bono riesgoso, que estaría en torno al 10\%
+	
+	
+\end{document}
